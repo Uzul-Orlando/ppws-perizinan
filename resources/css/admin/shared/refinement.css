@@ -1,0 +1,81 @@
+/* PPWS FE16.1 - Shared administrator refinement */
+
+.ppws-chevron {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    margin-left: auto;
+    transform: rotate(0deg);
+    transition: transform 200ms ease;
+    pointer-events: none;
+}
+
+details[open] > summary .ppws-chevron,
+[aria-expanded="true"] > .ppws-chevron {
+    transform: rotate(180deg);
+}
+
+.ppws-chevron svg {
+    width: 16px;
+    height: 16px;
+}
+
+summary.ppws-dropdown {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    list-style: none;
+}
+
+summary.ppws-dropdown::-webkit-details-marker {
+    display: none;
+}
+
+.ppws-sidebar-footer {
+    flex-shrink: 0;
+    border-top: 1px solid rgba(255,255,255,.12);
+    padding: 12px 14px;
+}
+
+.ppws-sidebar-logout {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 11px 12px;
+    border-radius: 9px;
+    color: #ffc5c5 !important;
+    background: transparent;
+    border: 0;
+    text-decoration: none;
+    cursor: pointer;
+    font: inherit;
+    box-sizing: border-box;
+    transition: background 180ms ease;
+}
+
+.ppws-sidebar-logout:hover {
+    background: rgba(255,120,120,.12);
+}
+
+.ppws-sidebar-logout svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.ppws-current-submenu {
+    background: rgba(255,255,255,.10) !important;
+    border-radius: 7px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ppws-chevron,
+    .ppws-sidebar-logout {
+        transition: none;
+    }
+}

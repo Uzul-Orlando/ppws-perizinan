@@ -1,0 +1,42 @@
+/* PPWS Dashboard Mobile Table */
+
+.ppws-responsive-table {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+
+@media (max-width: 768px) {
+    .ppws-responsive-table {
+        overflow-x: auto;
+        overscroll-behavior-inline: contain;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .ppws-responsive-table table {
+        width: 100%;
+        min-width: 455px;
+    }
+
+    .ppws-table-parent {
+        min-width: 0 !important;
+        max-width: 100% !important;
+    }
+}
+/* PPWS-FE16.7.2 START */
+
+@media (max-width: 600px) {
+    .barpair {
+        min-width: 0 !important;
+        gap: 3px !important;
+    }
+
+    .barpair .bar {
+        width: 18px !important;
+        max-width: 18px !important;
+        min-width: 0 !important;
+        flex-shrink: 1 !important;
+    }
+}
+
+/* PPWS-FE16.7.2 END */

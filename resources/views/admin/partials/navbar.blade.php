@@ -1,0 +1,3 @@
+@verbatim
+<header><div><button class="btn mobile" onclick="sidebar.classList.toggle('open')">☰</button> <b>Administrator</b></div><div class="headright"><input class="search" oninput="searchMenu(this.value)" placeholder="Cari menu..."/><button class="btn" onclick="notify('Notifikasi demo: 4 setoran menunggu verifikasi.')">♧</button><div class="avatar">AD</div><div class="profiletext"><b>Administrator</b><br/><span class="muted">Akses penuh</span></div><button class="btn" onclick="if(confirm('Keluar dari dashboard demo?')) location.href='/login'">Keluar</button></div></header>
+@endverbatim

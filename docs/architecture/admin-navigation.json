@@ -1,0 +1,22 @@
+{
+    "login-ppws-2027-v5.html":  "/login",
+    "dashboard-admin-ppws-2027.html":  "/admin/dashboard",
+    "data-santri-ppws-2027.html":  "/admin/data-santri",
+    "import-data.html":  "/admin/data-santri/import",
+    "import-foto.html":  "/admin/data-santri/import-foto",
+    "master-data-ppws-2027.html":  "/admin/master-data",
+    "surat-izin-ppws-2027.html":  "/admin/surat-izin",
+    "surat-hilang-ppws-2027.html":  "/admin/surat-hilang",
+    "pulang-kembali-ppws-2027.html":  "/admin/pulang-kembali",
+    "daful-ppws-2027.html":  "/admin/daful",
+    "dopp-cicilan-ppws-2027.html":  "/admin/dopp-cicilan",
+    "shift-setoran-ppws-2027.html":  "/admin/shift-setoran",
+    "live-monitoring-ppws-2027-v3.html":  "/admin/live-monitoring",
+    "laporan-ppws-2027.html":  "/admin/laporan",
+    "google-spreadsheet-ppws-2027.html":  "/admin/google-spreadsheet",
+    "pengaturan-sistem-ppws-2027.html":  "/admin/pengaturan-sistem",
+    "scanner.html":  "/admin/smart-scanner",
+    "printer.html":  "/admin/smart-printer",
+    "struk.html":  "/admin/smart-struk",
+    "system-health.html":  "/admin/system-health"
+}

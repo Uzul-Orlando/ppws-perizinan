@@ -1,0 +1,135 @@
+/* PPWS Unified Monitoring V4.1 */
+
+.ppws-unified-monitor {
+    background: #103b30;
+    color: #fff;
+    border-radius: 18px;
+    padding: clamp(16px, 2vw, 30px);
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.ppws-unified-monitor.ppws-large {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100dvh;
+    z-index: 100001;
+    border-radius: 0;
+    overflow: auto;
+}
+
+.ppws-unified-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 16px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid #416b5b;
+}
+
+.ppws-unified-title {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.ppws-unified-title img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+}
+
+.ppws-unified-title h2 {
+    color: white;
+    margin: 0;
+    font-size: clamp(18px, 2vw, 30px);
+}
+
+.ppws-unified-title small {
+    color: #b7dcca;
+}
+
+.ppws-unified-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.ppws-unified-clock {
+    font-size: clamp(18px, 2.5vw, 36px);
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.ppws-unified-button {
+    background: #194a3b;
+    color: white;
+    border: 1px solid #527968;
+    border-radius: 9px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font: inherit;
+}
+
+.ppws-unified-panel {
+    background: #194a3b !important;
+    border: 1px solid #416b5b !important;
+    border-radius: 16px;
+    padding: clamp(16px, 2vw, 28px);
+    color: white !important;
+}
+
+.ppws-unified-panel h1,
+.ppws-unified-panel h2,
+.ppws-unified-panel h3,
+.ppws-unified-panel strong,
+.ppws-unified-panel b {
+    color: #fff;
+}
+
+.ppws-unified-panel img {
+    object-fit: contain !important;
+    max-width: 100%;
+}
+
+.ppws-unified-panel .ppws-photo {
+    width: 100%;
+    height: auto !important;
+    aspect-ratio: 3 / 4;
+    max-height: 42vh;
+    object-fit: contain !important;
+    border-radius: 12px;
+    background: #d9e7dd;
+}
+
+.ppws-unified-panel .ppws-stat {
+    background: #103b30 !important;
+    color: white !important;
+    border-color: transparent !important;
+}
+
+.ppws-unified-panel .ppws-stat * {
+    color: inherit;
+}
+
+.ppws-unified-source {
+    display: none !important;
+}
+
+html.ppws-unified-lock,
+body.ppws-unified-lock {
+    overflow: hidden !important;
+}
+
+@media(max-width: 768px) {
+    .ppws-unified-header {
+        flex-wrap: wrap;
+    }
+
+    .ppws-unified-actions {
+        width: 100%;
+        justify-content: space-between;
+    }
+}

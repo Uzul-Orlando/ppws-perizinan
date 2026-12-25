@@ -1,0 +1,45 @@
+/* PPWS Smart Fullscreen V5 */
+
+.ppws-v5-expanded {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100dvh !important;
+    max-width: none !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: 24px !important;
+    padding-top: 64px !important;
+    box-sizing: border-box !important;
+    background: #103b30 !important;
+    color: #fff !important;
+    z-index: 2147483000 !important;
+    overflow: auto !important;
+}
+
+.ppws-v5-toggle {
+    position: fixed;
+    top: 14px;
+    right: 18px;
+    z-index: 2147483001;
+    background: #195b43;
+    border: 1px solid #659781;
+    border-radius: 10px;
+    padding: 11px 18px;
+    color: white;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+html.ppws-v5-lock,
+body.ppws-v5-lock {
+    overflow: hidden !important;
+}
+
+@media (max-width: 768px) {
+    .ppws-v5-expanded {
+        padding: 12px !important;
+        padding-top: 64px !important;
+    }
+}

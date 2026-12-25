@@ -1,0 +1,54 @@
+/* PPWS Smart Fullscreen Monitoring V4 */
+
+.ppws-monitor-expanded {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    height: 100dvh !important;
+    max-width: none !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: auto !important;
+    z-index: 99999 !important;
+    background: #103b30 !important;
+    border-radius: 0 !important;
+    box-sizing: border-box;
+}
+
+.ppws-monitor-stage {
+    transform-origin: top left;
+    margin: 0 !important;
+    box-sizing: border-box;
+}
+
+html.ppws-monitor-lock,
+body.ppws-monitor-lock {
+    overflow: hidden !important;
+}
+
+.ppws-monitor-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    white-space: nowrap;
+    padding: 10px 15px;
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 10px;
+    background: #194a3b;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.ppws-monitor-toggle:hover {
+    background: #28604d;
+}
+
+.ppws-monitor-floating {
+    position: fixed;
+    right: 20px;
+    top: 20px;
+    z-index: 100000;
+}

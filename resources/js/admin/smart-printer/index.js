@@ -1,0 +1,1 @@
+function demo(s){document.getElementById("feedback").textContent=s;}
